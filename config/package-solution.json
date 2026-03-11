@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "mermaid-diagram-generator-client-side-solution",
+    "id": "d7070647-4a6b-4574-9d91-66a5c197954f",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "MermaidDiagramGenerator description"
+      },
+      "longDescription": {
+        "default": "MermaidDiagramGenerator description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mermaid-diagram-generator Feature",
+        "description": "The feature that activates elements of the mermaid-diagram-generator solution.",
+        "id": "e97b1f7c-83a1-4781-90d4-0c7240815ae3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mermaid-diagram-generator.sppkg"
+  },
+}

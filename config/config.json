@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mermaid-diagram-with-copilot-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/mermaidDiagramWithCopilot/MermaidDiagramWithCopilotWebPart.js",
+          "manifest": "./src/webparts/mermaidDiagramWithCopilot/MermaidDiagramWithCopilotWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MermaidDiagramWithCopilotWebPartStrings": "lib/webparts/mermaidDiagramWithCopilot/loc/{locale}.js",
+    "PropertyControlStrings": "node_modules/@pnp/spfx-property-controls/lib/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

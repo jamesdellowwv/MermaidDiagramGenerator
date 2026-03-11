@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "MermaidDiagramGenerator",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "Mermaid Diagrams with Copilot",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.22.1",
+    "libraryName": "mermaid-diagram-generator",
+    "libraryId": "d7070647-4a6b-4574-9d91-66a5c197954f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionShortDescription": "MermaidDiagramGenerator description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

@@ -1,0 +1,37 @@
+
+.mermaidDiagramWithCopilot {
+  padding: 1em;
+  color: var(--bodyText);
+}
+
+.placeholder {
+  padding: 2em;
+  text-align: center;
+  color: var(--bodyText);
+  opacity: 0.6;
+  font-style: italic;
+}
+
+.copilotPanel {
+  margin-top: 1em;
+  padding: 1em;
+  border-top: 1px solid #edebe9;
+}
+
+.feedbackRow {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  margin-top: 8px;
+}
+
+.diagramContainer {
+  border: 1px solid #edebe9;
+  padding: 1em;
+  overflow: auto;
+  min-height: 200px;
+}
+
+.errorBar {
+  margin-top: 8px;
+}
